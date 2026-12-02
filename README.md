@@ -42,7 +42,6 @@ BIT Mesra CSE '27 · Backend & Distributed Systems · Full-Stack · AI/LLM · Op
 1. Selected for **Amazon ML Summer School 2026** with a sub-3000 rank out of 125,000+ applicants.
 2. **National Semi-Finalist**, Flipkart Grid 8.0 Hackathon.
 3. **Codeforces Specialist** (1482), **LeetCode Knight** (1963) and **CodeChef 3-star** (1730).
-4. **Rank 129 of 4,428** (top 3%), ICPC 2026 Online Challenge 1 powered by Huawei.
 
 ### Education
 
