@@ -6,6 +6,8 @@ BIT Mesra CSE '27 · Backend & Distributed Systems · Full-Stack · AI/LLM · Op
 [![Email](https://img.shields.io/badge/raunaktripathi749@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:raunaktripathi749@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rkt12)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=netlify&logoColor=white)](https://portfolio-rkt.netlify.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/rkt12/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/rmpmm)
 
 ## Works
 
