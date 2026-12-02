@@ -37,6 +37,13 @@ BIT Mesra CSE '27 · Backend & Distributed Systems · Full-Stack · AI/LLM · Op
    - Owned a multi-tenant WordPress hosting platform scaled to 100,000+ users, replacing manual ops with an event-driven provisioning pipeline (FastAPI, RabbitMQ, Argo Events, Argo Workflows) that automates the full tenant lifecycle.
    - Automated CI/CD with GitHub Actions (Node.js API on a VM) and GCP Cloud Build (React + Flask), cutting deployment time by 80%.
 
+### Achievements
+
+1. Selected for **Amazon ML Summer School 2026** with a sub-3000 rank out of 125,000+ applicants.
+2. **National Semi-Finalist**, Flipkart Grid 8.0 Hackathon.
+3. **Codeforces Specialist** (1482), **LeetCode Knight** (1963) and **CodeChef 3-star** (1730).
+4. **Rank 129 of 4,428** (top 3%), ICPC 2026 Online Challenge 1 powered by Huawei.
+
 ### Education
 
 - **B.I.T Mesra** — B.Tech, Computer Science & Engineering *(2023 – 2027)* · CGPA 8.65
