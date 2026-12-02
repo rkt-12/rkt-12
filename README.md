@@ -27,12 +27,12 @@ BIT Mesra CSE '27 · Backend & Distributed Systems · Full-Stack · AI/LLM · Op
 
 ### Experience
 
-1. **DSA Intern — Crio.Do** *(Jan 2026 – Present)*
+1. **DSA Intern, Crio.Do** *(Jan 2026 – Present)*
    - Authored 50+ ML modules end to end (problem statements, test cases, stubs, solutions), used by 1,000+ learners with an average rating of 4.5/5.
    - Built PowerBI and Jupyter Notebook modules for live interactive dashboards, achieving an 83% completion rate and cutting learner setup time by 40%.
    - Resolved 400+ student tickets on DSA, SQL, Jupyter and MERN with under 3 hr average response time, and fed recurring doubts back into content fixes that reduced repeat tickets by 60%.
 
-2. **Software Intern — Faralpha Technologies** *(Jun 2025 – Aug 2025)*
+2. **Software Intern, Faralpha Technologies** *(Jun 2025 – Aug 2025)*
    - Led end-to-end deployment of a React + Django Vision-AI app on AWS (EC2, Elastic Beanstalk, S3, RDS, CloudFront), serving 500+ users with 99% uptime.
    - Owned a multi-tenant WordPress hosting platform scaled to 100,000+ users, replacing manual ops with an event-driven provisioning pipeline (FastAPI, RabbitMQ, Argo Events, Argo Workflows) that automates the full tenant lifecycle.
    - Automated CI/CD with GitHub Actions (Node.js API on a VM) and GCP Cloud Build (React + Flask), cutting deployment time by 80%.
@@ -45,7 +45,8 @@ BIT Mesra CSE '27 · Backend & Distributed Systems · Full-Stack · AI/LLM · Op
 
 ### Education
 
-- **B.I.T Mesra** — B.Tech, Computer Science & Engineering *(2023 – 2027)* · CGPA 8.65
+- **B.I.T Mesra**: B.Tech, Computer Science & Engineering *(2023 – 2027)* · CGPA 8.65
+- **School**: Class X 95.6% · Class XII 94.8%
 
 ### Tech
 
