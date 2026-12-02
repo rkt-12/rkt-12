@@ -23,7 +23,7 @@ BIT Mesra CSE '27 · Backend & Distributed Systems · Full-Stack · AI/LLM · Op
 
 5. **[formy-ai](https://github.com/rkt-12/formy-ai)**: An AI-powered form builder with a drag-and-drop editor, form generation from natural-language prompts via the Gemini API, publishing with response collection, and an analytics dashboard. Next.js, Prisma, PostgreSQL, deployed on Vercel.
 
-6. **[token-bucket-rate-limiter](https://github.com/rkt-12/token-bucket-rate-limiter)**: A token-bucket rate limiter, the groundwork behind LimitPlane.
+6. **[Enterprise-RAG-Engine](https://github.com/rkt-12/Enterprise-RAG-Engine)**: A production-style RAG pipeline over ML research papers with LLM query rewriting, dual-chunk-size ensemble retrieval (BM25 + ChromaDB vectors), cross-encoder re-ranking and conversational memory. FastAPI backend, Streamlit frontend, GitHub Actions CI.
 
 ### Experience
 
