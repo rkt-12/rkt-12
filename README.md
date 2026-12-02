@@ -21,7 +21,7 @@ BIT Mesra CSE '27 · Backend & Distributed Systems · Full-Stack · AI/LLM · Op
 
 4. **[synapse](https://github.com/rkt-12/synapse)**: A terminal orchestrator that runs Claude Code, Gemini CLI and Codex CLI on one project in parallel with analysis-assigned roles, coordinating through a shared MCP message bus. TypeScript.
 
-5. **[Enterprise-RAG-Engine](https://github.com/rkt-12/Enterprise-RAG-Engine)**: A retrieval-augmented generation engine for question answering over enterprise documents.
+5. **[formy-ai](https://github.com/rkt-12/formy-ai)**: An AI-powered form builder with a drag-and-drop editor, form generation from natural-language prompts via the Gemini API, publishing with response collection, and an analytics dashboard. Next.js, Prisma, PostgreSQL, deployed on Vercel.
 
 6. **[token-bucket-rate-limiter](https://github.com/rkt-12/token-bucket-rate-limiter)**: A token-bucket rate limiter, the groundwork behind LimitPlane.
 
