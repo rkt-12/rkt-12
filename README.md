@@ -1,16 +1,42 @@
-## Hi there 👋
+# Raunak Kumar Tripathi
 
-<!--
-**rkt-12/rkt-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BIT Mesra CSE '27 · Backend & Distributed Systems · Full-Stack · AI/LLM · Open to roles across India
 
-Here are some ideas to get you started:
+[![rkt-12](https://img.shields.io/badge/@rkt--12-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rkt-12)
+[![Email](https://img.shields.io/badge/raunaktripathi749@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:raunaktripathi749@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rkt12)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=netlify&logoColor=white)](https://portfolio-rkt.netlify.app/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Works
+
+### Projects
+
+1. **[sync-engine](https://github.com/rkt-12/sync-engine)**: A real-time collaborative text editor built on a hand-written sequence CRDT (RGA), a Go WebSocket server persisting every edit to PostgreSQL, and a local-first Next.js client that works offline and merges cleanly on reconnect.
+
+2. **[LimitPlane](https://github.com/rkt-12/LimitPlane)**: A multi-tenant rate-limiting layer for any site that prices requests by cost class (an AI inference route spends 5 tokens where a health check spends 1) instead of counting them. Go, zero third-party dependencies.
+
+3. **[job-queue](https://github.com/rkt-12/job-queue)**: A reliable background job engine in Go on PostgreSQL alone, with priorities, delayed execution, crash-safe visibility timeouts, job dependencies and dead-letter recovery, all as SQL on a single table.
+
+4. **[synapse](https://github.com/rkt-12/synapse)**: A terminal orchestrator that runs Claude Code, Gemini CLI and Codex CLI on one project in parallel with analysis-assigned roles, coordinating through a shared MCP message bus. TypeScript.
+
+5. **[Enterprise-RAG-Engine](https://github.com/rkt-12/Enterprise-RAG-Engine)**: A retrieval-augmented generation engine for question answering over enterprise documents.
+
+6. **[token-bucket-rate-limiter](https://github.com/rkt-12/token-bucket-rate-limiter)**: A token-bucket rate limiter, the groundwork behind LimitPlane.
+
+### Experience
+
+1. **DSA Intern — Crio.Do** *(Jan 2026 – Present)*
+
+2. **Platform / DevOps Intern — Faralpha** *(Jun 2025 – Aug 2025)*
+
+### Education
+
+- **B.I.T Mesra** — B.Tech, Computer Science & Engineering *(2023 – 2027)* · CGPA 8.65
+
+### Tech
+
+Go · TypeScript · JavaScript · C++ · PostgreSQL · Docker · Kubernetes · Next.js · React · Node.js
+
+## Activity
+
+[![Raunak's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=rkt-12&theme=github-light&hide_border=true&hide_title=true&area=true)](https://github.com/rkt-12)
